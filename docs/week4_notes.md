@@ -21,3 +21,22 @@ The trimmed conversation forgot the first question. Trimming saves tokens, time 
 
 8. What temperature did you use for the chatbot and for the classifier, and why do they differ?
 The chatbot used temperature 0.3 for natural and consistent replies. The classifier used 0 to produce more predictable and accurate classifications.
+
+## Part B
+1. What is an embedding?
+   An embedding is a list of numbers that represents the meaning of a text. Texts with similar meanings have similar numbers, even if they use different words.
+
+2. How did your predicted order compare with the real order? Which pair surprised you  
+   My predicted order was mostly similar to the actual order. The pair that surprised me was “You can return opened shampoo” and “You cannot return opened shampoo” because they have opposite meanings but may still have a high similarity score.
+
+3. What did the “can return” / “cannot return” pair show about the limits of embeddings?
+   It showed that embeddings may not understand small but important differences, such as the word “not”. They can identify the topic but may miss the opposite meaning.
+
+4. Which questions did keyword search fail or get wrong, and what did meaning search do instead?
+   Keyword search failed or gave incorrect results for questions that used different words from the help centre. Meaning search found the correct sections by understanding the meaning of the questions.
+
+5. How did meaning search cope with your three questions? 
+   Meaning search generally handled the paraphrased question well. It could also find relevant sections for typing mistakes, but the mixed-language question was less accurate because the model was mainly trained on English.
+
+6. What two sections did you add, and how did you make sure they were suitable?
+   I added two sections about **[Section 1]** and **[Section 2]**. I used clear headings, simple language and kept each section focused on one topic with about 40–60 words. I also checked that the information did not contradict the existing sections.
