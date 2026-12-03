@@ -1,0 +1,17 @@
+1. Why is it better to wrap a model in a function with clear inputs and outputs than to leave it in a script?
+It makes the model easier to reuse, test, manage, and call from other parts of the application.
+
+2. What does validation protect against? Give one example from your own code.
+Validation prevents incorrect or missing inputs. For example, predict_churn() raises a ValueError if an invalid contract type like "Weekly" is given.
+
+3. Explain expected demand, safety stock, target stock and reorder quantity.
+- Expected demand: Estimated number of units customers will buy.
+- Safety stock: Extra stock kept to handle unexpected demand.
+- Target stock: Expected demand plus safety stock.
+- Reorder quantity: Number of units that need to be ordered.
+
+4. Which product needs the biggest reorder, and which will run out before delivery? Explain why.
+Dish soap 500 ml needs the biggest reorder of 144 units because its current stock is only 90 units. Body lotion 400 ml will run out before delivery because it has only 45 units and takes 5 days to arrive.
+
+5. What does a test give you that running the demo script does not? Describe what happened when you broke the code on purpose.
+Tests check whether the code works correctly in different situations. When max(0, ...) was removed, two tests failed because the reorder quantity became negative. After fixing the code, all 16 tests passed successfully.

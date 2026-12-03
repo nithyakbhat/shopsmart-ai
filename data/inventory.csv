@@ -1,0 +1,6 @@
+sku,name,share_of_orders,units_per_order,current_stock,lead_time_days
+SHAMP-250,Shampoo 250 ml,0.12,1.2,160,3
+SOAP-4PK,Bath soap 4-pack,0.18,1.1,240,2
+DISH-500,Dish soap 500 ml,0.15,1.0,90,4
+TOOTH-100,Toothpaste 100 g,0.20,1.3,420,2
+LOTION-400,Body lotion 400 ml,0.08,1.0,45,5
