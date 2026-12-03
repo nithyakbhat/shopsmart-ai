@@ -40,3 +40,28 @@ The chatbot used temperature 0.3 for natural and consistent replies. The classif
 
 6. What two sections did you add, and how did you make sure they were suitable?
    I added two sections about **[Section 1]** and **[Section 2]**. I used clear headings, simple language and kept each section focused on one topic with about 40–60 words. I also checked that the information did not contradict the existing sections.
+
+   # Part C
+
+1. Explain retrieve, augment and generate.
+Retrieve means finding relevant information from the knowledge base.
+Augment means adding that information to the user's question.
+Generate means creating an answer using the language model.
+
+2. What cutoff (MAX_DISTANCE) did you choose?
+I selected a cutoff by comparing relevant and irrelevant distances in rag_eval.py. It helps the system accept useful information and reject unrelated information.
+
+3. What happened in Experiment 1?
+The follow-up question did not contain enough topic information. Retrieval could select the wrong section, but the chatbot could use the previous conversation history to answer.
+
+4. What happened in Experiment 2?
+After changing 14 days to 30 days and rebuilding the index, the chatbot gave the updated answer. Without rebuilding, it continued using the old information. RAG allows us to update knowledge without retraining the model.
+
+5. What happened in Experiment 4?
+The COD limit was ₹3,000, so a ₹5,000 order was not eligible for cash on delivery. This shows that the model must correctly understand the retrieved information.
+
+6. What was your score on the ten-question test?
+I scored 9 out of 10 in the test. The most interesting failure was that the chatbot sometimes gave an incorrect answer when the retrieved information was not relevant to the user's question. This showed that RAG depends on retrieving the correct information to generate accurate answers.
+
+7. How can RAG still give a wrong answer?
+RAG can retrieve incorrect information or the model may misunderstand the context. Improving the FAQ content and retrieval cutoff can reduce this problem.
